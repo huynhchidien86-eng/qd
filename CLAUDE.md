@@ -184,6 +184,10 @@ Chốt từ video đầu tiên (IMG_5312, Fe silic EI). Mẫu ở `video/mau/fe-
   (4) Ý tưởng kênh kiến thức kiểu "Điện tử dân dụng": video NotebookLM Video Overview đặt giữa khung dọc, tiêu đề to dải đen
   trên, phụ đề dải đen dưới, chèn hình thật sản phẩm shop + link Shopee. Chờ anh gửi video NotebookLM đầu tiên để làm khung mẫu.
 - Máy cloud bị thay mới định kỳ: clip thô/video thành phẩm mất, chỉ còn repo. Video đã edit nằm ở Drive "VIDEO ĐÃ EDIT (Claude)".
+- **Video kiến thức (kiểu kênh "Điện tử dân dụng")**: `tools/khung_kien_thuc.py video_ngang.mp4 --tieu-de "Dòng 1\N{\c&H0000D7FF&}Dòng 2 vàng"
+  --chen clip_san_pham.mov --chen-tu 3 --chen-giay 5 --ket-dong-phu "..." --ket-loi "Cần ..., anh em ghé Linh Kiện Quỳnh Diễn nhé."
+  --nhac video/assets/nhac/moment-of-peace.mp3 -o ...`: tên shop + tiêu đề to dải đen trên, video giữa, phụ đề dải dưới (Whisper
+  tự nghe; `--chi-phu-de` lấy .srt sửa tay rồi `--srt`), cuối chèn hình thật + khung kết + giọng mời. Tài liệu nguồn NotebookLM ở `kien-thuc/`.
 - **Phụ đề phải hiện chữ chuẩn** (SOPOKA, 3000W, 15A, 250V, 1µF), cách đọc ("Sô pô ca", "ba nghìn oát") chỉ để ở vế sau `|`.
   Dòng lời đọc không có `|` thì phụ đề hiện y lời đọc: 01/11 phải dựng lại 17 video vì lỗi này. Rà trước khi dựng:
   `grep -n "^[^|#]*\(oát\|am pe\|vôn\|Sô pô\|Uan chi\|micro\)" video/mau/*.loi.txt | grep -v mo-dau`.

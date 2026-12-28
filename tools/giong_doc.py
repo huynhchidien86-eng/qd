@@ -49,7 +49,10 @@ def tts_edge(text, out, voice, rate, pitch="+0Hz"):
     # edge-tts chỉ tin chứng chỉ của certifi; nạp thêm CA của máy (proxy công ty/cloud).
     cafile = os.environ.get("SSL_CERT_FILE") or os.environ.get("REQUESTS_CA_BUNDLE")
     if cafile and Path(cafile).exists():
-        communicate._SSL_CTX.load_verify_locations(cafile)
+        # Tên biến đổi theo phiên bản edge-tts (_SSL_CTX → SSL_CTX).
+        ctx = getattr(communicate, "SSL_CTX", None) or getattr(communicate, "_SSL_CTX", None)
+        if ctx is not None:
+            ctx.load_verify_locations(cafile)
     proxy = os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy")
     asyncio.run(edge_tts.Communicate(text, voice, rate=rate, pitch=pitch, proxy=proxy).save(str(out)))
 
