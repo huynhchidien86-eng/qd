@@ -54,7 +54,16 @@ def tts_edge(text, out, voice, rate, pitch="+0Hz"):
         if ctx is not None:
             ctx.load_verify_locations(cafile)
     proxy = os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy")
-    asyncio.run(edge_tts.Communicate(text, voice, rate=rate, pitch=pitch, proxy=proxy).save(str(out)))
+    # Dịch vụ thỉnh thoảng ngắt kết nối khi gọi liên tục: thử lại vài lần, chờ tăng dần.
+    import time
+    for lan in range(5):
+        try:
+            asyncio.run(edge_tts.Communicate(text, voice, rate=rate, pitch=pitch, proxy=proxy).save(str(out)))
+            return
+        except Exception:
+            if lan == 4:
+                raise
+            time.sleep(5 * (lan + 1))
 
 
 def tts_espeak(text, out, rate):

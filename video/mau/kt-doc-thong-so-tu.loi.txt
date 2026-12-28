@@ -1,0 +1,11 @@
+# Video kiến thức từ blog "Giải mã các ký hiệu trên tụ điện và cách đọc thông số chuẩn" (linhkienquynhdien.com).
+# Ảnh (video/tho/kt-tu/raw, --giay 5.6): pi-vang 2,3 · keo-vang 0,1 · cbb22 1,2 · hoa-470 0 · hoa-330 3 · kapa 1,3.
+@0.3 Tụ nhỏ thường ghi mã 3 số, ví dụ 104. | Tụ nhỏ thường ghi mã ba số, ví dụ một không bốn.
+2 số đầu là giá trị, số thứ 3 là số chữ số 0 thêm vào, tính bằng pF. | Hai số đầu là giá trị, số thứ ba là số chữ số không thêm vào, tính bằng pi cô fa ra.
+@10.2 Vậy 104 là 100.000pF, tức 100nF hay 0.1µF. | Vậy một không bốn là một trăm nghìn pi cô fa ra, tức một trăm na nô fa ra, hay không phẩy một micro fa ra.
+@15.3 Chữ cái sau mã là sai số: J ±5%, K ±10%, M ±20%. | Chữ cái sau mã là sai số: J cộng trừ năm phần trăm, K mười phần trăm, M hai mươi phần trăm.
+@20.3 Tụ CBB22 105J-400V: 1µF, sai số 5%, chịu 400V. | Tụ xê bê bê hai hai, một không năm J, bốn trăm vôn: là một micro fa ra, sai số năm phần trăm, chịu được bốn trăm vôn.
+@30.2 Tụ hóa ghi thẳng: 470µF 25V. Vạch màu trên thân là cực âm. | Tụ hóa thì ghi thẳng: bốn trăm bảy mươi micro fa ra, hai mươi lăm vôn. Vạch màu trên thân là cực âm.
+@36.8 Khi thay tụ: đúng dung lượng, điện áp bằng hoặc cao hơn tụ cũ. | Khi thay tụ, chọn đúng dung lượng, điện áp bằng hoặc cao hơn tụ cũ.
+@40.9 Tụ quạt, tụ máy bơm ghi: 2.5µF ±5% 450VAC. | Tụ quạt, tụ máy bơm thì ghi như: hai phẩy năm micro fa ra, cộng trừ năm phần trăm, bốn trăm năm mươi vôn xoay chiều.
+@47.4 | Cần tụ điện đủ loại, anh em ghé Linh Kiện Quỳnh Diễn nhé.
