@@ -291,3 +291,6 @@ Chốt từ video đầu tiên (IMG_5312, Fe silic EI). Mẫu ở `video/mau/fe-
   (NotebookLM). NotebookLM nay xuất được 9:16 có sẵn phụ đề: chỉ thêm hộp tên shop + 5s ảnh sản phẩm thật + khung kết + nhạc (lệnh
   `tools/lenh/dung-kien-thuc.sh`). Drive connector `download_file_content` tải được file ≤10MB thẳng vào máy (không qua base64);
   file >10MB (vd "03 Vids tu dieu hoa.mp4" 20MB) cần chia sẻ link rồi curl.
+- NotebookLM hàng loạt: `tools/tao_nguon_notebooklm.py` (danh sách DS: số, key, bài blog, từ khóa sản phẩm) sinh `kien-thuc/NN-*.md`
+  → tải lên Drive thư mục KIẾN THỨC thành Google Doc → LỆNH 6 trong `app/cau-lenh-app.md` cho app tạo video "NN NotebookLM <tên>.mp4".
+  Đợt 1 (28/12): 04–11 = bài GA4 hạng 1,2,3,5+6,7,9,11,13. Video về: thêm hộp tên shop + 5s ảnh sản phẩm thật + khung kết + nhạc như 235–236.
