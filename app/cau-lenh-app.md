@@ -65,13 +65,15 @@ Dùng Chrome của tôi, chỉ thao tác trong Google Vids và Google Drive.
    mỗi dấu hiệu một dòng chữ ngắn; (4) phân biệt tụ yếu / thiếu gas / hỏng block; (5) kiểm tra: ngắt điện, xả tụ, đo µF;
    (6) để lâu dễ hỏng block; (7) kết: 'Kiểm tra tụ trước khi nạp gas'. Dùng hình/video stock về máy lạnh, dàn nóng, tụ điện,
    thợ điện lạnh. Chữ trên màn hình ngắn, to, dễ đọc. Không dùng logo hay thương hiệu khác."
-4. Nếu Vids cho chọn khung dọc 9:16 thì chọn dọc; không có thì để ngang 16:9.
-5. Giọng đọc (voiceover): nếu có giọng Tiếng Việt thì bật; nếu KHÔNG có giọng Tiếng Việt thì TẮT voiceover
-   (bên Claude Code sẽ lồng giọng Việt + phụ đề sau). Không chèn nhạc nền.
+4. Chọn khung DỌC 9:16.
+5. Bật giọng đọc (voiceover) Tiếng Việt, chọn giọng tự nhiên, tốc độ hơi nhanh, không đều đều buồn ngủ
+   (nghe thử vài giọng, chọn giọng rõ chữ nhất). Kiểm tra giọng đọc đúng các từ: µF đọc "micro fara", VAC đọc "vôn xoay chiều",
+   "block" đọc "lốc". KHÔNG chèn nhạc nền (bên Claude Code sẽ thêm nhạc của shop).
+   Chừa trống khoảng 1/6 phía dưới khung hình (không đặt chữ ở đó) để chèn phụ đề.
 6. Xem lại các cảnh, sửa chữ tiếng Việt sai dấu/sai nghĩa nếu có. Không tự thêm thông số không có trong tài liệu.
 7. Xuất (Download) MP4, rồi tải lên Drive https://drive.google.com/drive/folders/1yMlMnkqq7T_t8nMdO4F1BiSjaUMBvRAP
    tên "03 Vids tu dieu hoa.mp4" (không được thì báo đường dẫn file để tôi kéo thả).
-8. Báo lại: video dài bao nhiêu, khung dọc hay ngang, có giọng đọc không, chữ từng cảnh là gì (liệt kê).
+8. Báo lại: video dài bao nhiêu, dùng giọng nào, chữ từng cảnh là gì (liệt kê).
 ```
 
 ## LỆNH 4: Lấy bài blog nhiều lượt xem nhất (Google Analytics)
