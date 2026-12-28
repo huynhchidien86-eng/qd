@@ -279,3 +279,8 @@ Chốt từ video đầu tiên (IMG_5312, Fe silic EI). Mẫu ở `video/mau/fe-
   perfect-beauty `1n8JmbNnNFqbbDKuJ5P-PH3OT124M7arg`, moment-of-peace `1xuyFMbaw01eLY_xCH9W-ks4TcOL6kLj_`,
   latin-salsa `18qkxq83uJBeAk3qQjwhcdYTy5abObHgP`, halloween-spooky (không hợp) `1Bcbt2azcDct-sp9HA2mPao2LAAymIHks`.
 - Kiểm tra giọng đọc: chạy Whisper nghe lại video (dùng `load_audio` trong `edit.py`).
+- **NotebookLM**: tài liệu nguồn em soạn đưa lên Drive thư mục `KIẾN THỨC NotebookLM (Claude)` (folder id `1yMlMnkqq7T_t8nMdO4F1BiSjaUMBvRAP`,
+  bản gốc trong `kien-thuc/`). Anh tạo Video Overview trong NotebookLM, tải MP4 về bỏ vào thư mục đó (chia sẻ link) → em đóng khung
+  bằng `tools/khung_kien_thuc.py`. Bài 02 = đọc thông số tụ (cùng chủ đề video 234 làm bằng ảnh, để so sánh 2 cách).
+- Web shop `linhkienquynhdien.com` (Sapo Web): dữ liệu 1.360 sản phẩm `san-pham/san-pham.json|csv` (lấy bằng `<url>.json`), 637 bài blog
+  `san-pham/blog.json`. Ảnh ở `bizweb.dktcdn.net` (đã mở mạng). GA4 (G-853GVPNJGK) chưa đọc được: tài khoản Google đã nối Supermetrics không có quyền.
