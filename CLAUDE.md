@@ -284,3 +284,6 @@ Chốt từ video đầu tiên (IMG_5312, Fe silic EI). Mẫu ở `video/mau/fe-
   bằng `tools/khung_kien_thuc.py`. Bài 02 = đọc thông số tụ (cùng chủ đề video 234 làm bằng ảnh, để so sánh 2 cách).
 - Web shop `linhkienquynhdien.com` (Sapo Web): dữ liệu 1.360 sản phẩm `san-pham/san-pham.json|csv` (lấy bằng `<url>.json`), 637 bài blog
   `san-pham/blog.json`. Ảnh ở `bizweb.dktcdn.net` (đã mở mạng). GA4 (G-853GVPNJGK) chưa đọc được: tài khoản Google đã nối Supermetrics không có quyền.
+- **Việc nhờ app Claude trên máy tính anh** (có Chrome đã đăng nhập): câu lệnh soạn sẵn ở `app/cau-lenh-app.md` (bản Google Doc
+  "00 CÂU LỆNH DÁN VÀO APP CLAUDE" trong thư mục KIẾN THỨC NotebookLM). Lệnh 1–2 NotebookLM, 3 Google Vids (không có giọng Việt thì
+  tắt voiceover, em lồng giọng HoaiMy + phụ đề), 4 GA4 lượt xem trang → Sheet, 5 Sapo bán chạy → Sheet. Kết quả đổ vào thư mục đó.
