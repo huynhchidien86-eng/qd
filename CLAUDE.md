@@ -175,6 +175,15 @@ Chốt từ video đầu tiên (IMG_5312, Fe silic EI). Mẫu ở `video/mau/fe-
   vecni/keo Tân Phú/stato/Fe silic, sò Toshiba, mạch sạc ắc quy, vôn kế, kẹp 100A/500A… + 7 video ảnh còn lại (`anh2-*`).
   Bỏ: quat-tan-nhiet (quảng cáo dựng sẵn), clip trùng, clip AI. Thư mục `MAKETING/MEDIA/Video Tài/VIDEO` (1DjeP…) có IMG_5650
   (7.6GB) và IMG_5328 CHƯA chia sẻ (tải về ra trang đăng nhập). Sau đợt này clip/ảnh thô coi như hết thật.
+- **Việc đang dở (28/12)**: (1) Lịch đăng Facebook 233 video ở `lich/lich-dang-facebook.csv` (2 bài/ngày từ 03/11); em không
+  đăng được Facebook (không có kết nối; Supermetrics chỉ đăng Instagram) → anh tự lên lịch trong Meta Business Suite.
+  (2) Nhân bản giọng anh Diên: đã gửi đoạn văn mẫu ~2 phút để anh ghi âm; khi có file → thử viXTTS/F5-TTS tiếng Việt
+  (miễn phí, chạy CPU) trước, chưa đạt thì ElevenLabs (cần API key). Không đưa file giọng lên git.
+  (3) Anh có gói Google AI Pro (Drive 2TB, Gemini, Veo/Flow, Google Vids, NotebookLM): em không đăng nhập được các app này;
+  cách làm: em soạn prompt/kịch bản → anh tạo trong Vids/Flow/NotebookLM → xuất MP4 vào Drive → em hoàn thiện theo phong cách shop.
+  (4) Ý tưởng kênh kiến thức kiểu "Điện tử dân dụng": video NotebookLM Video Overview đặt giữa khung dọc, tiêu đề to dải đen
+  trên, phụ đề dải đen dưới, chèn hình thật sản phẩm shop + link Shopee. Chờ anh gửi video NotebookLM đầu tiên để làm khung mẫu.
+- Máy cloud bị thay mới định kỳ: clip thô/video thành phẩm mất, chỉ còn repo. Video đã edit nằm ở Drive "VIDEO ĐÃ EDIT (Claude)".
 - **Phụ đề phải hiện chữ chuẩn** (SOPOKA, 3000W, 15A, 250V, 1µF), cách đọc ("Sô pô ca", "ba nghìn oát") chỉ để ở vế sau `|`.
   Dòng lời đọc không có `|` thì phụ đề hiện y lời đọc: 01/11 phải dựng lại 17 video vì lỗi này. Rà trước khi dựng:
   `grep -n "^[^|#]*\(oát\|am pe\|vôn\|Sô pô\|Uan chi\|micro\)" video/mau/*.loi.txt | grep -v mo-dau`.
