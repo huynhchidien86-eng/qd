@@ -16,3 +16,14 @@ python3 tools/edit.py video/tho/kt-tu/hinh.mp4 --khung 9:16 --phu-de-cao 10 --ch
   --nhac video/assets/nhac/inspiring-acoustic.mp3 --nhac-am-luong 0.112 -o "$B/234 Cach doc thong so tu dien - kien thuc.mp4"
 # Ảnh nguồn (sản phẩm web): tu-pi-vang-104-0-1uf-50v, tu-keo-vang-104j-100, tu-keo-nau-do-cbb22-105j-400v,
 # tu-hoa-470uf-16v-25v-35v-50v-mau-ngau-nhien, tu-hoa-loc-nguon-330uf-450v-30x40mm, tu-de-kapa-2-5uf-450vac-tinh-chi (4 ảnh đầu mỗi cái).
+
+# 235–236: video NotebookLM (9:16, có sẵn phụ đề, tải từ Drive thư mục KIẾN THỨC bằng download_file_content, ≤10MB)
+# + 5s ảnh sản phẩm thật ở đuôi (anh_video.py) → ghép → hộp tên shop, khung kết, câu mời, nhạc. Giữ nguyên giọng (--nen-am-luong 1).
+K=video/tho/kt-nblm
+python3 tools/anh_video.py video/tho/kt-tu/raw/tu-de-kapa-2-5uf-450va-3.png -o $K/duoi02.mp4 --giay 5
+python3 tools/anh_video.py $K/raw/eun35-2.png -o $K/duoi03.mp4 --giay 5   # ảnh 3 của sản phẩm tu-nhom-35uf-450v-eun-sung
+for k in 02 03; do ffmpeg -y -v error -i $K/nb$k.mp4 -i $K/duoi$k.mp4 -filter_complex "[0:v]scale=1080:1920,fps=30,setsar=1,format=yuv420p[a];[1:v]scale=1080:1920,fps=30,setsar=1,format=yuv420p[b];[0:a]aformat=sample_rates=48000:channel_layouts=stereo[aa];[1:a]aformat=sample_rates=48000:channel_layouts=stereo[ba];[a][aa][b][ba]concat=n=2:v=1:a=1[v][au]" -map "[v]" -map "[au]" -c:v libx264 -crf 18 -c:a aac $K/ghep$k.mp4; done
+python3 tools/edit.py $K/ghep02.mp4 --khung 9:16 --chuan-am --goc --nen-am-luong 1 --chu $M/kt-nblm-02.ass --giong $M/kt-nblm-02.loi.txt \
+  --sfx "65.4:whoosh" --nhac video/assets/nhac/inspiring-acoustic.mp3 --nhac-am-luong 0.079 -o "$B/235 Doc thong so tu dien - NotebookLM.mp4"
+python3 tools/edit.py $K/ghep03.mp4 --khung 9:16 --chuan-am --goc --nen-am-luong 1 --chu $M/kt-nblm-03.ass --giong $M/kt-nblm-03.loi.txt \
+  --sfx "55.1:whoosh" --nhac video/assets/nhac/promotion.mp3 --nhac-am-luong 0.069 -o "$B/236 Dau hieu tu dieu hoa sap hong - NotebookLM.mp4"

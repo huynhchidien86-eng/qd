@@ -283,7 +283,11 @@ Chốt từ video đầu tiên (IMG_5312, Fe silic EI). Mẫu ở `video/mau/fe-
   bản gốc trong `kien-thuc/`). Anh tạo Video Overview trong NotebookLM, tải MP4 về bỏ vào thư mục đó (chia sẻ link) → em đóng khung
   bằng `tools/khung_kien_thuc.py`. Bài 02 = đọc thông số tụ (cùng chủ đề video 234 làm bằng ảnh, để so sánh 2 cách).
 - Web shop `linhkienquynhdien.com` (Sapo Web): dữ liệu 1.360 sản phẩm `san-pham/san-pham.json|csv` (lấy bằng `<url>.json`), 637 bài blog
-  `san-pham/blog.json`. Ảnh ở `bizweb.dktcdn.net` (đã mở mạng). GA4 (G-853GVPNJGK) chưa đọc được: tài khoản Google đã nối Supermetrics không có quyền.
+  `san-pham/blog.json`. Ảnh ở `bizweb.dktcdn.net` (đã mở mạng). GA4: app Claude đã xuất Sheet "GA4 luot xem trang 12 thang" (bản CSV `san-pham/ga4-luot-xem-12-thang.csv`); bài blog xếp hạng theo lượt xem ở `kien-thuc/xep-hang-blog-ga4.md` (✅ = đã làm video): làm video theo thứ tự này.
 - **Việc nhờ app Claude trên máy tính anh** (có Chrome đã đăng nhập): câu lệnh soạn sẵn ở `app/cau-lenh-app.md` (bản Google Doc
   "00 CÂU LỆNH DÁN VÀO APP CLAUDE" trong thư mục KIẾN THỨC NotebookLM). Lệnh 1–2 NotebookLM, 3 Google Vids (Vids CÓ giọng tiếng Việt
   và khung 9:16: dùng luôn giọng Vids, em thêm phụ đề, tên shop, khung kết, nhạc), 4 GA4 lượt xem trang → Sheet, 5 Sapo bán chạy → Sheet. Kết quả đổ vào thư mục đó.
+- 28/12 video kiến thức: 234 Đọc thông số tụ (ảnh web + giọng HoaiMy), 235 cùng chủ đề bằng NotebookLM, 236 Tụ điều hòa sắp hỏng
+  (NotebookLM). NotebookLM nay xuất được 9:16 có sẵn phụ đề: chỉ thêm hộp tên shop + 5s ảnh sản phẩm thật + khung kết + nhạc (lệnh
+  `tools/lenh/dung-kien-thuc.sh`). Drive connector `download_file_content` tải được file ≤10MB thẳng vào máy (không qua base64);
+  file >10MB (vd "03 Vids tu dieu hoa.mp4" 20MB) cần chia sẻ link rồi curl.

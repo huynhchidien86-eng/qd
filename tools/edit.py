@@ -611,6 +611,8 @@ def main():
             from giong_doc import make_voice
             voice, srt, voice_end = make_voice(args.giong, tmp, args.giong_engine,
                                                args.giong_doc, args.toc_do, args.cao_giong)
+            if not srt.read_text(encoding="utf-8").strip():
+                srt = None  # chỉ có câu kết "@giây | lời": không có phụ đề nào (file rỗng làm libass lỗi)
             if args.srt:  # video có người nói: phụ đề theo lời thật, giọng đọc chỉ thêm câu kết…
                 srt = tmp / "subs.srt"
                 shutil.copy(args.srt, srt)
