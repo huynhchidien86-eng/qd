@@ -1,14 +1,18 @@
 # Cách đấu tụ đề cho motor 1 pha
 Nguồn: bài blog Linh Kiện Quỳnh Diễn – https://linhkienquynhdien.com/cach-dau-tu-de-cho-motor-1-pha-dung-ky-thuat-de-hieu-cho-nguoi-moi-bat-dau
 
-## Lưu ý khi làm video (bắt buộc)
-- Chỉ dùng thông tin trong tài liệu này, không bịa thông số.
-- Không nói quá: không hứa "bền vĩnh viễn", "không bao giờ hỏng", không hứa tiết kiệm bao nhiêu phần trăm điện.
-- Luôn nhắc an toàn: ngắt điện (cầu dao) và xả tụ trước khi chạm tay; không quen điện thì nhờ thợ.
+## Đối tượng và cách làm video (bắt buộc)
+- Người xem là THỢ: thợ điện, thợ điện lạnh, thợ sửa quạt, máy bơm, motor, chủ tiệm sửa chữa. KHÔNG phải người dùng tự sửa tại nhà.
+- Nói kiểu dân nghề, gọi người xem là "anh em thợ". Đi thẳng vào kỹ thuật: thông số, cách đo, cách bắt bệnh nhanh,
+  lỗi hay gặp, mẹo nghề, chọn linh kiện đúng chuẩn để máy chạy bền, khách không quay lại bảo hành.
+- Bỏ qua kiến thức quá cơ bản. KHÔNG nói "tự thay tại nhà", "không cần gọi thợ", "nhờ thợ".
+  Bài blog gốc có chỗ viết cho người dùng: khi làm video hãy chuyển sang góc nhìn thợ.
+- An toàn nhắc ngắn gọn kiểu nghề: cắt điện, xả tụ trước khi đo, tháo.
+- Chỉ dùng thông tin trong tài liệu, không bịa thông số, không nói quá ("bền vĩnh viễn", "không bao giờ hỏng").
 - Đơn vị viết chuẩn: µF, VAC, W. Đọc µF là "micro fara".
+- Kết video: anh em thợ cần linh kiện (lấy lẻ hoặc số lượng) thì ghé Linh Kiện Quỳnh Diễn.
 
-## Nội dung bài: Cách đấu tụ đề cho motor 1 pha đúng kỹ thuật, dễ hiểu cho người mới bắt đầu
-Cách đấu tụ đề cho motor 1 pha đúng kỹ thuật, dễ hiểu cho người mới bắt đầu
+## Tư liệu kỹ thuật (lấy từ bài blog của shop)
 Trong thực tế sửa chữa điện, motor 1 pha được sử dụng rất rộng rãi trong các thiết bị như máy bơm nước, quạt công nghiệp, máy tiện, máy nén khí nhỏ…. Khác với motor 3 pha có khả năng tự khởi động nhờ sự lệch pha tự nhiên của dòng điện, motor 1 pha không thể tự tạo mô-men xoắn để khởi động. Chính vì vậy, để motor 1 pha khởi động, chúng ta phải dùng tụ đề hỗ trợ.
 Đấu tụ đề cho motor 1 pha là công việc cơ bản nhưng nếu người mới không nắm rõ nguyên lý và sơ đồ đấu dây, việc đấu sai rất dễ làm motor không chạy hoặc thậm chí cháy cuộn dây. Bài viết này sẽ giải thích từ nguyên lý, cách chọn tụ đề, sơ đồ đấu dây cơ bản cho đến những sai lầm thường gặp, giúp anh em thợ mới, chủ cửa hàng hoặc người có chút nghề điện có thể tự tin thực hiện.
 Vì sao motor 1 pha cần tụ đề?

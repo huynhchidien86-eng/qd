@@ -1,13 +1,18 @@
 # Tụ quạt bao nhiêu µF là chuẩn?
 Nguồn: bài blog Linh Kiện Quỳnh Diễn – https://linhkienquynhdien.com/tu-quat-bao-nhieu-f-la-chuan-cach-xac-dinh-dung-de-tranh-hu-hai-thiet-bi
 
-## Lưu ý khi làm video (bắt buộc)
-- Chỉ dùng thông tin trong tài liệu này, không bịa thông số.
-- Không nói quá: không hứa "bền vĩnh viễn", "không bao giờ hỏng", không hứa tiết kiệm bao nhiêu phần trăm điện.
-- Luôn nhắc an toàn: ngắt điện (cầu dao) và xả tụ trước khi chạm tay; không quen điện thì nhờ thợ.
+## Đối tượng và cách làm video (bắt buộc)
+- Người xem là THỢ: thợ điện, thợ điện lạnh, thợ sửa quạt, máy bơm, motor, chủ tiệm sửa chữa. KHÔNG phải người dùng tự sửa tại nhà.
+- Nói kiểu dân nghề, gọi người xem là "anh em thợ". Đi thẳng vào kỹ thuật: thông số, cách đo, cách bắt bệnh nhanh,
+  lỗi hay gặp, mẹo nghề, chọn linh kiện đúng chuẩn để máy chạy bền, khách không quay lại bảo hành.
+- Bỏ qua kiến thức quá cơ bản. KHÔNG nói "tự thay tại nhà", "không cần gọi thợ", "nhờ thợ".
+  Bài blog gốc có chỗ viết cho người dùng: khi làm video hãy chuyển sang góc nhìn thợ.
+- An toàn nhắc ngắn gọn kiểu nghề: cắt điện, xả tụ trước khi đo, tháo.
+- Chỉ dùng thông tin trong tài liệu, không bịa thông số, không nói quá ("bền vĩnh viễn", "không bao giờ hỏng").
 - Đơn vị viết chuẩn: µF, VAC, W. Đọc µF là "micro fara".
+- Kết video: anh em thợ cần linh kiện (lấy lẻ hoặc số lượng) thì ghé Linh Kiện Quỳnh Diễn.
 
-## Nội dung bài: Tụ Quạt Bao Nhiêu µF Là Chuẩn? Cách Xác Định Đúng Để Tránh Hỏng Quạt
+## Tư liệu kỹ thuật (lấy từ bài blog của shop)
 Tụ quạt bao nhiêu µF là chuẩn? Đây là câu hỏi rất nhiều thợ sửa điện, chủ cửa hàng linh kiện và người dùng tự sửa quạt tại nhà thường gặp. Thực tế, mỗi loại quạt như quạt bàn, quạt đứng, quạt hộp, quạt trần hay quạt công nghiệp đều cần một trị số tụ điện phù hợp. Nếu chọn sai tụ, quạt có thể chạy yếu, khó khởi động, motor nóng nhanh, hao điện hoặc giảm tuổi thọ đáng kể.
 Trong bài viết này, Linh Kiện Quỳnh Diễn sẽ giúp bạn hiểu rõ tụ quạt dùng để làm gì, bảng trị số tụ phổ biến cho từng loại quạt, dấu hiệu tụ bị yếu và những sai lầm cần tránh khi thay tụ.
 Tụ Quạt Là Gì? Vì Sao Cần Chọn Đúng Trị Số?

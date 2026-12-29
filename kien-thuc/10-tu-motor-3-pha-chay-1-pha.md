@@ -1,13 +1,18 @@
 # Tính tụ cho motor 3 pha chạy điện 1 pha
 Nguồn: bài blog Linh Kiện Quỳnh Diễn – https://linhkienquynhdien.com/cach-tinh-tu-dien-cho-motor-3-pha-chay-1-pha-don-gian-de-ap-dung
 
-## Lưu ý khi làm video (bắt buộc)
-- Chỉ dùng thông tin trong tài liệu này, không bịa thông số.
-- Không nói quá: không hứa "bền vĩnh viễn", "không bao giờ hỏng", không hứa tiết kiệm bao nhiêu phần trăm điện.
-- Luôn nhắc an toàn: ngắt điện (cầu dao) và xả tụ trước khi chạm tay; không quen điện thì nhờ thợ.
+## Đối tượng và cách làm video (bắt buộc)
+- Người xem là THỢ: thợ điện, thợ điện lạnh, thợ sửa quạt, máy bơm, motor, chủ tiệm sửa chữa. KHÔNG phải người dùng tự sửa tại nhà.
+- Nói kiểu dân nghề, gọi người xem là "anh em thợ". Đi thẳng vào kỹ thuật: thông số, cách đo, cách bắt bệnh nhanh,
+  lỗi hay gặp, mẹo nghề, chọn linh kiện đúng chuẩn để máy chạy bền, khách không quay lại bảo hành.
+- Bỏ qua kiến thức quá cơ bản. KHÔNG nói "tự thay tại nhà", "không cần gọi thợ", "nhờ thợ".
+  Bài blog gốc có chỗ viết cho người dùng: khi làm video hãy chuyển sang góc nhìn thợ.
+- An toàn nhắc ngắn gọn kiểu nghề: cắt điện, xả tụ trước khi đo, tháo.
+- Chỉ dùng thông tin trong tài liệu, không bịa thông số, không nói quá ("bền vĩnh viễn", "không bao giờ hỏng").
 - Đơn vị viết chuẩn: µF, VAC, W. Đọc µF là "micro fara".
+- Kết video: anh em thợ cần linh kiện (lấy lẻ hoặc số lượng) thì ghé Linh Kiện Quỳnh Diễn.
 
-## Nội dung bài: Cách Tính Tụ Điện Cho Motor 3 Pha Chạy 1 Pha Đơn Giản, Dễ Áp Dụng
+## Tư liệu kỹ thuật (lấy từ bài blog của shop)
 Trong thực tế sửa chữa điện dân dụng và cơ khí, nhiều trường hợp chỉ có nguồn điện 1 pha 220V nhưng lại cần sử dụng motor 3 pha. Khi đó, giải pháp phổ biến nhất là dùng tụ điện để tạo lệch pha, giúp motor có thể khởi động và hoạt động ổn định.
 Tuy nhiên, nếu chọn sai tụ đề hoặc tụ ngậm, motor có thể chạy yếu, rung mạnh, nóng bất thường hoặc cháy dây quấn. Bài viết dưới đây sẽ giúp bạn hiểu cách tính tụ điện cho motor 3 pha chạy 1 pha một cách đơn giản, dễ áp dụng và sát thực tế.
 Vì sao motor 3 pha chạy 1 pha cần tụ đề và tụ ngậm?

@@ -294,3 +294,8 @@ Chốt từ video đầu tiên (IMG_5312, Fe silic EI). Mẫu ở `video/mau/fe-
 - NotebookLM hàng loạt: `tools/tao_nguon_notebooklm.py` (danh sách DS: số, key, bài blog, từ khóa sản phẩm) sinh `kien-thuc/NN-*.md`
   → tải lên Drive thư mục KIẾN THỨC thành Google Doc → LỆNH 6 trong `app/cau-lenh-app.md` cho app tạo video "NN NotebookLM <tên>.mp4".
   Đợt 1 (28/12): 04–11 = bài GA4 hạng 1,2,3,5+6,7,9,11,13. Video về: thêm hộp tên shop + 5s ảnh sản phẩm thật + khung kết + nhạc như 235–236.
+- **Đối tượng khách hàng là THỢ** (thợ điện, điện lạnh, sửa quạt/máy bơm/motor, tiệm sửa chữa), KHÔNG phải người dùng tự sửa
+  tại nhà. Video kiến thức/lời đọc: gọi "anh em thợ", nói kỹ thuật (thông số, đo, bắt bệnh, lỗi hay gặp, chọn linh kiện chuẩn),
+  không nói "tự thay tại nhà/không cần gọi thợ/nhờ thợ"; kết "anh em thợ cần linh kiện lấy lẻ hay số lượng thì ghé…".
+  Bài blog gốc nhiều bài viết cho người dùng → tài liệu nguồn NotebookLM phải chuyển sang góc nhìn thợ (LUAT trong
+  `tools/tao_nguon_notebooklm.py`). Đợt 04–11 bản đầu (viết cho người dùng) bị chê 29/12, làm lại bản "- tho".

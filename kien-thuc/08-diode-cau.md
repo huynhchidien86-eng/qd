@@ -1,13 +1,18 @@
 # Diode cầu là gì? Cách kiểm tra
 Nguồn: bài blog Linh Kiện Quỳnh Diễn – https://linhkienquynhdien.com/diode-cau-la-gi-cach-lap-cach-kiem-tra-va-cac-loi-thuong-gap
 
-## Lưu ý khi làm video (bắt buộc)
-- Chỉ dùng thông tin trong tài liệu này, không bịa thông số.
-- Không nói quá: không hứa "bền vĩnh viễn", "không bao giờ hỏng", không hứa tiết kiệm bao nhiêu phần trăm điện.
-- Luôn nhắc an toàn: ngắt điện (cầu dao) và xả tụ trước khi chạm tay; không quen điện thì nhờ thợ.
+## Đối tượng và cách làm video (bắt buộc)
+- Người xem là THỢ: thợ điện, thợ điện lạnh, thợ sửa quạt, máy bơm, motor, chủ tiệm sửa chữa. KHÔNG phải người dùng tự sửa tại nhà.
+- Nói kiểu dân nghề, gọi người xem là "anh em thợ". Đi thẳng vào kỹ thuật: thông số, cách đo, cách bắt bệnh nhanh,
+  lỗi hay gặp, mẹo nghề, chọn linh kiện đúng chuẩn để máy chạy bền, khách không quay lại bảo hành.
+- Bỏ qua kiến thức quá cơ bản. KHÔNG nói "tự thay tại nhà", "không cần gọi thợ", "nhờ thợ".
+  Bài blog gốc có chỗ viết cho người dùng: khi làm video hãy chuyển sang góc nhìn thợ.
+- An toàn nhắc ngắn gọn kiểu nghề: cắt điện, xả tụ trước khi đo, tháo.
+- Chỉ dùng thông tin trong tài liệu, không bịa thông số, không nói quá ("bền vĩnh viễn", "không bao giờ hỏng").
 - Đơn vị viết chuẩn: µF, VAC, W. Đọc µF là "micro fara".
+- Kết video: anh em thợ cần linh kiện (lấy lẻ hoặc số lượng) thì ghé Linh Kiện Quỳnh Diễn.
 
-## Nội dung bài: Diode cầu là gì? Cách lắp, cách kiểm tra và các lỗi thường gặp
+## Tư liệu kỹ thuật (lấy từ bài blog của shop)
 🧩 Diode cầu là gì? Cách lắp, cách kiểm tra và các lỗi thường gặp
 1. Diode cầu là gì?
 Diode cầu, hay còn gọi là cầu chỉnh lưu (bridge rectifier), là một mạch gồm 4 diode được kết nối theo cấu hình cầu. Mục đích của nó là chuyển đổi dòng điện xoay chiều (AC) thành dòng điện một chiều (DC). (nguồn: BYJU'S)

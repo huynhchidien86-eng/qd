@@ -102,36 +102,42 @@ Dùng Chrome của tôi, CHỈ ĐỌC trong trang quản trị Sapo, không sử
 4. Báo lại 10 sản phẩm bán chạy nhất.
 ```
 
-## LỆNH 6: Tạo hàng loạt 8 video NotebookLM (bài blog nhiều lượt xem nhất, 04–11)
+## LỆNH 6: Tạo hàng loạt 8 video NotebookLM cho THỢ (bài blog nhiều lượt xem nhất, 04–11)
 
 ```
-Dùng Chrome của tôi, chỉ thao tác trong NotebookLM và Google Drive. Làm lần lượt cho TỪNG dòng trong danh sách dưới
-(mỗi dòng: số | tên | link Google Doc nguồn | tên file MP4 | trọng tâm). Mỗi bài một notebook riêng.
-   04 | Tụ quạt bao nhiêu µF là chuẩn | https://docs.google.com/document/d/1QeuNGz-gFEvdZZjEQthlURAMBCqSTt4vN7Z4LWtEQdQ/edit | "04 NotebookLM tu quat bao nhieu uF.mp4" | Trọng tâm: cách xác định số µF tụ cho quạt bàn, quạt đứng, quạt trần, quạt hút; dấu hiệu chọn sai µF; chọn điện áp 400–450VAC
-   05 | Lốc quạt B3 B4 B5 | https://docs.google.com/document/d/1Npvi9EXykE_fZ7GyxFS-GpaOJtk5trCJa2ozmIwlTPA/edit | "05 NotebookLM loc quat B3 B4 B5.mp4" | Trọng tâm: lốc (stator) quạt B3 B4 B5 là gì, khác nhau ở đâu, chọn đúng loại cho quạt, dấu hiệu lốc hỏng
-   06 | Cách đấu tụ đề motor 1 pha | https://docs.google.com/document/d/1Nr95DeGKuC56vnG8jQseKlws3-5k4ViHSfajvMqhqRY/edit | "06 NotebookLM dau tu de motor 1 pha.mp4" | Trọng tâm: vai trò tụ đề, cách nhận dây cuộn chạy/cuộn đề, sơ đồ đấu tụ, lỗi đấu sai, an toàn khi đấu
-   07 | Tụ ngậm và tụ đề khác nhau | https://docs.google.com/document/d/1k_Da1R7iV3GUhiCbrVSLM-pCzm0y_FY3VX4XHdb8wE0/edit | "07 NotebookLM tu ngam tu de.mp4" | Trọng tâm: tụ ngậm (tụ chạy) và tụ đề (tụ khởi động) khác nhau về chức năng, cách nhận biết, lắp nhầm thì sao, vì sao máy chạy mãi không mát
-   08 | Diode cầu là gì, cách kiểm tra | https://docs.google.com/document/d/1WvMq4kg_G3_Y1EYOUI_zez9EvhII4SzoHH8C5mev3D4/edit | "08 NotebookLM diode cau.mp4" | Trọng tâm: diode cầu là gì, ký hiệu chân AC và + −, cách lắp, cách đo kiểm tra bằng đồng hồ, lỗi thường gặp
-   09 | Thay tụ quạt trần tại nhà | https://docs.google.com/document/d/1NtO8lfJ47wI9vA06jrl7q64_59epXXZax0bo15J5zCg/edit | "09 NotebookLM thay tu quat tran.mp4" | Trọng tâm: dấu hiệu tụ quạt trần hỏng, chọn tụ thay đúng µF, các bước thay an toàn (ngắt cầu dao, xả tụ, đấu dây)
-   10 | Tính tụ motor 3 pha chạy 1 pha | https://docs.google.com/document/d/16KJYkb35JSsQj79KdTuk36TqmBLJTUc1_2fGhy9l6sQ/edit | "10 NotebookLM tu motor 3 pha chay 1 pha.mp4" | Trọng tâm: công thức ước lượng µF theo công suất motor, cách đấu, giới hạn công suất, lưu ý motor nóng
-   11 | Quạt hư tụ hay hư stator | https://docs.google.com/document/d/1HxBoBvYtgiyCCRe-qOGAKIZtXLUNuTA5WYcBKCLFq_E/edit | "11 NotebookLM quat hu tu hay stator.mp4" | Trọng tâm: 5 cách phân biệt quạt hư tụ hay hư stator (lốc), cách kiểm tra nhanh, sửa đúng đỡ tốn
+Dùng Chrome của tôi, chỉ thao tác trong NotebookLM và Google Drive. Đây là bản làm lại: người xem là THỢ
+(thợ điện, điện lạnh, sửa quạt, máy bơm, motor), không phải người dùng tự sửa tại nhà.
+Làm lần lượt cho TỪNG dòng dưới đây (số | tên | link Google Doc nguồn "bản THỢ" | tên file MP4 | trọng tâm).
+   04 | Tụ quạt bao nhiêu µF là chuẩn | https://docs.google.com/document/d/1F4x7197i16eXP9qfo75dMuB-3lj_cBNQMHxucrUGbmY/edit | "04 NotebookLM tu quat bao nhieu uF - tho.mp4" | Trọng tâm: chọn đúng µF cho từng loại quạt bàn, đứng, trần, hút; đo tụ bằng đồng hồ; lắp sai µF thì quạt bị gì; chọn điện áp 400–450VAC
+   05 | Lốc quạt B3 B4 B5 | https://docs.google.com/document/d/1042OMB6ZoTbEYc37J3lNBDm5RmEhRtk67YfQiXHswM0/edit | "05 NotebookLM loc quat B3 B4 B5 - tho.mp4" | Trọng tâm: phân biệt lốc (stator) B3 B4 B5, chọn đúng cỡ khi thay, dấu hiệu lốc hỏng, lắp cho chuẩn
+   06 | Cách đấu tụ đề motor 1 pha | https://docs.google.com/document/d/1RoTNXLDlk6uSVSRAbGGwFqiBXwrQ6FhckHLaQ6m2z2Y/edit | "06 NotebookLM dau tu de motor 1 pha - tho.mp4" | Trọng tâm: đo nhận dây cuộn chạy, cuộn đề, chân chung; sơ đồ đấu tụ đề; lỗi đấu sai và hậu quả; an toàn
+   07 | Tụ ngậm và tụ đề khác nhau | https://docs.google.com/document/d/1W0dqw-HDzAwhhSr25sMUZARKR0UTOdLLBKloSKH8vPE/edit | "07 NotebookLM tu ngam tu de - tho.mp4" | Trọng tâm: tụ ngậm (tụ chạy) và tụ đề (tụ khởi động) khác nhau về chức năng, cách nhận biết trên vỏ, lắp nhầm thì máy bị gì, bắt bệnh máy chạy không mát
+   08 | Diode cầu, cách kiểm tra | https://docs.google.com/document/d/1xp0uzW-ONDvP_8ByRMKVT7yiCSv01X_bs9mU2n3zhr8/edit | "08 NotebookLM diode cau - tho.mp4" | Trọng tâm: ký hiệu chân AC và + −, đo kiểm tra diode cầu bằng đồng hồ, lỗi hay gặp, chọn dòng và áp khi thay
+   09 | Thay tụ quạt trần: chọn đúng µF, đấu đúng dây | https://docs.google.com/document/d/1-N_Lu2RLLslb7Ze1EDXTbgRDzG3avIR4W-H9XlGvRxs/edit | "09 NotebookLM thay tu quat tran - tho.mp4" | Trọng tâm: bắt bệnh quạt trần do tụ, đo tụ, chọn tụ thay đúng µF và điện áp, đấu dây đúng, lỗi thay sai làm quạt yếu hoặc nóng
+   10 | Tính tụ motor 3 pha chạy 1 pha | https://docs.google.com/document/d/1LmR-NHLdGk9TXk82p3LFoynfBmLHZW02PLroENWjh1s/edit | "10 NotebookLM tu motor 3 pha chay 1 pha - tho.mp4" | Trọng tâm: công thức ước lượng µF theo công suất motor, sơ đồ đấu, giới hạn công suất, motor nóng thì xử lý sao
+   11 | Quạt hư tụ hay hư stator | https://docs.google.com/document/d/1rEEq5gwQM_0-fMPmGJfkOPsJPMqYzE58pbx_Y9T2OPA/edit | "11 NotebookLM quat hu tu hay stator - tho.mp4" | Trọng tâm: 5 cách bắt bệnh quạt hư tụ hay hư stator (lốc), đo nhanh tại chỗ, tránh thay nhầm tốn công
 
 Với mỗi bài:
-1. Mở https://notebooklm.google.com, tạo notebook mới đặt tên "<số> <tên>", thêm nguồn là Google Doc ở link tương ứng.
+1. Mở https://notebooklm.google.com. Nếu đã có notebook "<số> ..." từ lần trước thì xoá nguồn cũ trong đó,
+   không thì tạo notebook mới tên "<số> <tên> (thợ)". Thêm nguồn là Google Doc ở link tương ứng (bản THỢ).
 2. Ngôn ngữ đầu ra: Tiếng Việt.
-3. Tuỳ chỉnh Video Overview: định dạng ngắn (Brief), khung DỌC 9:16 như các video trước, lời dặn:
-   "Video tiếng Việt khoảng 1 phút cho thợ điện và người dùng gia đình, chủ đề: <tên>. Trọng tâm: <trọng tâm>.
-   Mở đầu bằng một câu hỏi/tình huống gây tò mò. Chỉ dùng thông tin trong tài liệu, không bịa thông số, không nói quá.
-   Nhắc an toàn điện khi có thao tác (ngắt cầu dao, xả tụ). Đọc µF là "micro fara". Giọng gần gũi, nhanh gọn.
-   Cuối video nhắc: linh kiện có tại Linh Kiện Quỳnh Diễn. Không hiển thị logo hay thương hiệu khác."
-4. Bấm Tạo. Không cần chờ bài này xong mới làm bài sau: tạo hết các notebook rồi quay lại kiểm tra từng cái.
-5. Khi video xong: xem nhanh, nếu có lỗi rõ ràng (sai thông số so với tài liệu, chữ tiếng Việt sai nặng) thì tạo lại 1 lần.
+3. Tuỳ chỉnh Video Overview: định dạng ngắn (Brief), khung DỌC 9:16, lời dặn:
+   "Video tiếng Việt khoảng 1 phút dành cho THỢ điện, thợ sửa quạt, máy bơm, motor. Chủ đề: <tên>. Trọng tâm: <trọng tâm>.
+   Gọi người xem là "anh em thợ", nói kiểu dân nghề, đi thẳng vào kỹ thuật: thông số, cách đo, bắt bệnh nhanh, lỗi hay gặp,
+   mẹo chọn linh kiện chuẩn để máy chạy bền, khách không quay lại bảo hành. Bỏ kiến thức quá cơ bản.
+   TUYỆT ĐỐI không nói "tự thay tại nhà", "không cần gọi thợ", "nhờ thợ". Mở đầu bằng một tình huống thợ hay gặp.
+   Chỉ dùng thông tin trong tài liệu, không bịa thông số, không nói quá. An toàn nhắc ngắn: cắt điện, xả tụ trước khi đo.
+   Đọc µF là "micro fara". Cuối video: anh em thợ cần linh kiện lấy lẻ hay số lượng thì ghé Linh Kiện Quỳnh Diễn.
+   Không hiển thị logo hay thương hiệu khác."
+4. Bấm Tạo. Tạo hết các bài rồi quay lại kiểm tra từng cái.
+5. Khi video xong: xem nhanh. Nếu vẫn có câu kiểu "tự làm tại nhà, không cần gọi thợ" hoặc sai thông số so với tài liệu
+   thì tạo lại 1 lần.
 6. Tải MP4 về, tải lên Drive https://drive.google.com/drive/folders/1yMlMnkqq7T_t8nMdO4F1BiSjaUMBvRAP với đúng tên file
-   ở cột thứ 4 (không được thì báo đường dẫn file trên máy để tôi kéo thả).
+   ở cột thứ 4 (có chữ "- tho"). Bản cũ (không có "- tho") để nguyên, tôi tự xoá sau.
 7. Cuối cùng báo lại bảng: số bài, độ dài video, đã lên Drive chưa, lỗi gì nếu có.
 ```
 
-➡️ Xong thì nhắn ở phiên cloud: **"8 video NotebookLM 04–11 đã có trong thư mục KIẾN THỨC NotebookLM, em hoàn thiện đi."**
+➡️ Xong thì nhắn ở phiên cloud: **"8 video NotebookLM bản thợ 04–11 đã có trong thư mục KIẾN THỨC NotebookLM, em hoàn thiện đi."**
 
 ---
 

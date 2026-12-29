@@ -1,13 +1,18 @@
 # Lốc quạt B3, B4, B5 khác nhau thế nào?
 Nguồn: bài blog Linh Kiện Quỳnh Diễn – https://linhkienquynhdien.com/su-that-ve-loc-quat-b3-b4-b5-dung-de-quat-hong-chi-vi-mot-chi-tiet-nho
 
-## Lưu ý khi làm video (bắt buộc)
-- Chỉ dùng thông tin trong tài liệu này, không bịa thông số.
-- Không nói quá: không hứa "bền vĩnh viễn", "không bao giờ hỏng", không hứa tiết kiệm bao nhiêu phần trăm điện.
-- Luôn nhắc an toàn: ngắt điện (cầu dao) và xả tụ trước khi chạm tay; không quen điện thì nhờ thợ.
+## Đối tượng và cách làm video (bắt buộc)
+- Người xem là THỢ: thợ điện, thợ điện lạnh, thợ sửa quạt, máy bơm, motor, chủ tiệm sửa chữa. KHÔNG phải người dùng tự sửa tại nhà.
+- Nói kiểu dân nghề, gọi người xem là "anh em thợ". Đi thẳng vào kỹ thuật: thông số, cách đo, cách bắt bệnh nhanh,
+  lỗi hay gặp, mẹo nghề, chọn linh kiện đúng chuẩn để máy chạy bền, khách không quay lại bảo hành.
+- Bỏ qua kiến thức quá cơ bản. KHÔNG nói "tự thay tại nhà", "không cần gọi thợ", "nhờ thợ".
+  Bài blog gốc có chỗ viết cho người dùng: khi làm video hãy chuyển sang góc nhìn thợ.
+- An toàn nhắc ngắn gọn kiểu nghề: cắt điện, xả tụ trước khi đo, tháo.
+- Chỉ dùng thông tin trong tài liệu, không bịa thông số, không nói quá ("bền vĩnh viễn", "không bao giờ hỏng").
 - Đơn vị viết chuẩn: µF, VAC, W. Đọc µF là "micro fara".
+- Kết video: anh em thợ cần linh kiện (lấy lẻ hoặc số lượng) thì ghé Linh Kiện Quỳnh Diễn.
 
-## Nội dung bài: Sự Thật Về Lóc Quạt B3, B4, B5 – Đừng Để Quạt Hỏng Chỉ Vì Một Chi Tiết Nhỏ
+## Tư liệu kỹ thuật (lấy từ bài blog của shop)
 Lóc quạt là một bộ phận quan trọng trong cấu tạo của quạt điện, quyết định đến hiệu suất làm mát, độ bền và mức tiêu thụ điện năng. Tuy nhiên, nhiều người sử dụng quạt mà không thực sự hiểu rõ về lóc quạt, đặc biệt là các loại lóc quạt B3, B4, B5.
 Một trong những câu hỏi phổ biến nhất hiện nay là: quạt B3 B4 là gì, hay quạt B3, B4, B5 là gì? Việc chọn nhầm lóc quạt hoặc không bảo trì đúng cách có thể khiến quạt của bạn chạy yếu, rung lắc, phát ra tiếng ồn hoặc thậm chí hỏng sớm.
 Vậy làm thế nào để hiểu đúng và chọn đúng loại lóc quạt cho từng dòng quạt? Hãy cùng Linh Kiện Quỳnh Diễn khám phá ngay bên dưới!

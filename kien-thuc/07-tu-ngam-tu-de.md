@@ -1,13 +1,18 @@
 # Tụ ngậm và tụ đề khác nhau thế nào?
 Nguồn: bài blog Linh Kiện Quỳnh Diễn – https://linhkienquynhdien.com/phan-biet-tu-ngam-va-tu-de-ly-do-vi-sao-may-chay-mai-van-khong-mat, https://linhkienquynhdien.com/tu-ngam-va-tu-de-khac-nhau-the-nao-phan-biet-dung-de-tranh-hong-motor
 
-## Lưu ý khi làm video (bắt buộc)
-- Chỉ dùng thông tin trong tài liệu này, không bịa thông số.
-- Không nói quá: không hứa "bền vĩnh viễn", "không bao giờ hỏng", không hứa tiết kiệm bao nhiêu phần trăm điện.
-- Luôn nhắc an toàn: ngắt điện (cầu dao) và xả tụ trước khi chạm tay; không quen điện thì nhờ thợ.
+## Đối tượng và cách làm video (bắt buộc)
+- Người xem là THỢ: thợ điện, thợ điện lạnh, thợ sửa quạt, máy bơm, motor, chủ tiệm sửa chữa. KHÔNG phải người dùng tự sửa tại nhà.
+- Nói kiểu dân nghề, gọi người xem là "anh em thợ". Đi thẳng vào kỹ thuật: thông số, cách đo, cách bắt bệnh nhanh,
+  lỗi hay gặp, mẹo nghề, chọn linh kiện đúng chuẩn để máy chạy bền, khách không quay lại bảo hành.
+- Bỏ qua kiến thức quá cơ bản. KHÔNG nói "tự thay tại nhà", "không cần gọi thợ", "nhờ thợ".
+  Bài blog gốc có chỗ viết cho người dùng: khi làm video hãy chuyển sang góc nhìn thợ.
+- An toàn nhắc ngắn gọn kiểu nghề: cắt điện, xả tụ trước khi đo, tháo.
+- Chỉ dùng thông tin trong tài liệu, không bịa thông số, không nói quá ("bền vĩnh viễn", "không bao giờ hỏng").
 - Đơn vị viết chuẩn: µF, VAC, W. Đọc µF là "micro fara".
+- Kết video: anh em thợ cần linh kiện (lấy lẻ hoặc số lượng) thì ghé Linh Kiện Quỳnh Diễn.
 
-## Nội dung bài: Phân Biệt Tụ Ngậm Và Tụ Đề! Lý Do Vì Sao Máy Chạy Mãi Vẫn Không Mát
+## Tư liệu kỹ thuật (lấy từ bài blog của shop)
 Bạn từng gặp tình trạng máy bơm nước quay nhưng không lên nước, quạt trần quay yếu dù đã bật số lớn nhất, hoặc máy lạnh chạy ồn nhưng phòng vẫn không mát? Nhiều người thường nghĩ ngay đến motor yếu, nguồn điện sụt áp, thiếu gas hoặc máy đã quá cũ. Tuy nhiên, trong rất nhiều trường hợp, nguyên nhân lại đến từ một linh kiện nhỏ nhưng cực kỳ quan trọng: tụ điện.
 Trong các thiết bị sử dụng motor 1 pha như quạt trần, máy bơm nước, điều hòa, máy lạnh, tụ điện có nhiệm vụ tạo lệch pha, hỗ trợ motor khởi động và duy trì vòng quay ổn định. Hai loại tụ được dùng phổ biến nhất là tụ đề và tụ ngậm. Nếu chọn sai loại tụ, sai trị số hoặc dùng tụ đã yếu, thiết bị có thể bị rung, nóng, chạy yếu, hao điện, thậm chí làm cháy motor.
 Tụ điện trong motor 1 pha là gì?
@@ -57,7 +62,7 @@ Tụ đúng, máy chạy êm, thiết bị bền, tiết kiệm chi phí sửa c
 - Facebook: Linh Kiện Điện Tử Quỳnh Diễn
 tụ đề, tụ ngậm, tụ điện motor 1 pha, tụ đề máy bơm nước, tụ ngậm quạt trần, tụ điện quạt trần, tụ điều hòa, tụ máy lạnh, tụ KAPA, tụ TinhChi, tụ ABM, tụ CBB60, tụ CBB65, tụ CD60, cách chọn tụ điện, phân biệt tụ đề và tụ ngậm.
 
-## Nội dung bài: Tụ Ngậm Và Tụ Đề Khác Nhau Thế Nào? Phân Biệt Đúng Để Tránh Hỏng Motor
+## Tư liệu kỹ thuật (lấy từ bài blog của shop)
 Trong sửa chữa điện máy, rất nhiều anh em thợ hoặc người mới vào nghề thường nhầm lẫn giữa tụ ngậm và tụ đề. Cả hai đều là tụ điện AC, thường dùng cho motor, quạt, máy bơm, máy lạnh… nhưng chức năng lại hoàn toàn khác nhau. Nếu lắp sai loại tụ hoặc chọn sai trị số, motor có thể chạy yếu, nóng nhanh, rung mạnh, hao điện, thậm chí cháy cuộn dây. Bài viết này sẽ giúp anh em hiểu rõ tụ ngậm và tụ đề khác nhau thế nào, cách nhận biết, cách lựa chọn đúng kỹ thuật và những lỗi cần tránh khi thay tụ trong thực tế.
 Tụ ngậm là gì?
 Tụ ngậm, còn gọi là tụ chạy hoặc Running Capacitor, là loại tụ được nối thường trực trong mạch motor. Nhiệm vụ chính của tụ ngậm là tạo dòng điện lệch pha giữa cuộn chính và cuộn phụ, giúp motor vận hành ổn định trong suốt quá trình hoạt động.
